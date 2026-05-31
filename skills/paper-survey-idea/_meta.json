@@ -1,0 +1,14 @@
+{
+  "name": "paper-survey-idea",
+  "version": "1.0.0",
+  "description": "批量论文对比：生成 Markdown 综述表格，并基于局限性交叉组合生成创新研究点",
+  "scripts": {
+    "survey": {
+      "path": "scripts/survey.py",
+      "description": "读取多篇论文 PDF，提取摘要与引言，输出对比表格和创新 Idea",
+      "parameters": {
+        "papers": { "type": "string", "required": true, "description": "JSON 数组字符串，每项 {\"path\":\"...\", \"name\":\"论文简称\"}" }
+      }
+    }
+  }
+}

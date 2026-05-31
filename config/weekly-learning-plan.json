@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "schedule": {
+    "cron": "0 21 * * 0",
+    "description": "每周日 21:00（在周复盘 20:00 之后）"
+  },
+  "dependsOn": {
+    "weeklyReviewDir": "reviews",
+    "comment": "优先读取同周次的 reviews/YYYY-Www.md"
+  },
+  "delivery": {
+    "channel": "feishu",
+    "dm": {
+      "enabled": true,
+      "to": "ou_86896f43562e9c77226e9e9540abe4c1"
+    },
+    "groups": ["oc_2d3df5d00bf876bff9570f2ccd4ea5b5"]
+  },
+  "analysis": {
+    "language": "zh-CN",
+    "weakPointCategories": [
+      "概念理解",
+      "公式推导",
+      "工程实现",
+      "论文阅读",
+      "习题应用",
+      "知识串联"
+    ],
+    "severityLevels": ["高", "中", "低"]
+  },
+  "plan": {
+    "nextWeekDays": 7,
+    "dailyStudyMinutesTarget": 60,
+    "sections": [
+      "薄弱点诊断",
+      "优先级排序",
+      "下周每日计划",
+      "复习资料清单",
+      "检验方式"
+    ]
+  }
+}

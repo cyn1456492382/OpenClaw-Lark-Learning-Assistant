@@ -1,0 +1,15 @@
+{
+  "name": "layered-expert-explainer",
+  "version": "1.0.0",
+  "description": "分层答疑：根据 depth 参数切换基础/进阶/科研三种讲解模式，固化 System Prompt 杜绝模型自由发挥",
+  "scripts": {
+    "explain": {
+      "path": "scripts/explain.py",
+      "description": "输出对应深度的 System Prompt 与用户问题拼接",
+      "parameters": {
+        "depth": { "type": "string", "required": true, "description": "basic | advanced | research" },
+        "question": { "type": "string", "required": true, "description": "用户原始问题" }
+      }
+    }
+  }
+}

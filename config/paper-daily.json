@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "schedule": {
+    "cron": "0 9 * * *",
+    "pushCron": "10 9 * * *",
+    "description": "每天 09:00 生成；09:10 脚本自动推送群聊（仅群、无 agent）"
+  },
+  "delivery": {
+    "channel": "feishu",
+    "dm": {
+      "enabled": false,
+      "to": "ou_86896f43562e9c77226e9e9540abe4c1"
+    },
+    "groups": ["oc_2d3df5d00bf876bff9570f2ccd4ea5b5"]
+  },
+  "directions": {
+    "llm": {
+      "label": "大模型",
+      "arxivCategories": ["cs.CL", "cs.LG", "cs.AI"],
+      "keywords": ["LLM", "language model", "transformer", "reasoning", "agent"]
+    },
+    "vision": {
+      "label": "视觉模型",
+      "arxivCategories": ["cs.CV"],
+      "keywords": ["vision", "multimodal", "diffusion", "detection", "segmentation", "VLM"]
+    }
+  },
+  "rotation": {
+    "mode": "daily-alternate",
+    "order": ["llm", "vision"],
+    "comment": "奇数日大模型，偶数日视觉模型（按上海时区日期）"
+  },
+  "quality": {
+    "excludeArxivDays": 14,
+    "maxPublishedDays": 10,
+    "minFreshPapers": 3,
+    "comment": "14天内推荐过的arxivId不再出现；优先近10天新稿"
+  },
+  "papers": {
+    "minCount": 1,
+    "maxCount": 5,
+    "language": "zh-CN",
+    "reproducibleMinScore": 6,
+    "comment": "至少标注 1 篇「可尝试复现」；评分维度见 scoring"
+  },
+  "scoring": {
+    "scale": 10,
+    "dimensions": [
+      {
+        "id": "practicality",
+        "label": "实用性",
+        "description": "工程可落地、数据/代码可得、对研究或产品有直接参考价值"
+      },
+      {
+        "id": "innovation",
+        "label": "创新性",
+        "description": "问题定义、方法或实验设计有明确新意，非纯增量堆砌"
+      }
+    ],
+    "overallMethod": "average",
+    "comment": "综合分 = (实用性 + 创新性) / 2，保留一位小数"
+  }
+}

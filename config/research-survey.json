@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "schedule": {
+    "cron": "0 22 * * 0",
+    "description": "每周日 22:00（周复盘与学习规划之后）"
+  },
+  "delivery": {
+    "channel": "feishu",
+    "dm": {
+      "enabled": true,
+      "to": "ou_86896f43562e9c77226e9e9540abe4c1"
+    },
+    "groups": ["oc_2d3df5d00bf876bff9570f2ccd4ea5b5"]
+  },
+  "directions": {
+    "llm": {
+      "label": "大模型",
+      "scope": "大语言模型、推理、Agent、对齐、训练与评测"
+    },
+    "vision": {
+      "label": "视觉模型",
+      "scope": "计算机视觉、多模态、3D视觉、视频理解、扩散与VLM"
+    }
+  },
+  "rotation": {
+    "mode": "weekly-alternate",
+    "order": ["llm", "vision"],
+    "comment": "ISO 周次奇数=大模型，偶数=视觉（与按日轮换互补，覆盖双方向）"
+  },
+  "survey": {
+    "language": "zh-CN",
+    "minReferences": 3,
+    "sections": [
+      "领域概述",
+      "研究脉络与趋势",
+      "代表性工作",
+      "方法对比",
+      "开放问题",
+      "小结"
+    ]
+  },
+  "ideas": {
+    "minIdeas": 3,
+    "maxIdeas": 5,
+    "ideaTemplate": [
+      "标题",
+      "问题与动机",
+      "创新点",
+      "技术路线",
+      "与已有工作的差异",
+      "可行性（数据/算力/周期）",
+      "潜在风险"
+    ]
+  },
+  "feishuPush": {
+    "mode": "full",
+    "splitMessages": 2,
+    "comment": "full=推送完整综述与 Idea；超长时拆成 2 条消息（part1 综述 + part2 Idea）"
+  },
+  "sources": {
+    "weeklyManifestScript": "scripts/collect-weekly-materials.sh",
+    "papersDir": "papers",
+    "reviewsDir": "reviews",
+    "plansDir": "plans",
+    "paperNotesDir": "notes/papers",
+    "includeDigests": false
+  }
+}

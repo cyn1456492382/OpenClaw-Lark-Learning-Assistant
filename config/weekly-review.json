@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "schedule": {
+    "cron": "0 20 * * 0",
+    "description": "每周日 20:00 自动复盘"
+  },
+  "weekDefinition": {
+    "startDay": "monday",
+    "comment": "周一 00:00 至周日 23:59 为一周"
+  },
+  "delivery": {
+    "channel": "feishu",
+    "dm": {
+      "enabled": true,
+      "to": "ou_86896f43562e9c77226e9e9540abe4c1"
+    },
+    "groups": ["oc_2d3df5d00bf876bff9570f2ccd4ea5b5"]
+  },
+  "sources": {
+    "pptNotesDir": "notes/ppt",
+    "paperNotesDir": "notes/papers",
+    "exerciseDir": "notes/exercises",
+    "autoInclude": {
+      "dailyPapers": "papers",
+      "dailyDigests": false,
+      "paperAnalyzerExcel": true,
+      "tmpOpenclawDownloads": "/tmp/openclaw"
+    }
+  },
+  "review": {
+    "language": "zh-CN",
+    "minMaterialsWarning": 1,
+    "sections": [
+      "素材清单",
+      "知识主线",
+      "分模块复盘",
+      "易混易错",
+      "自测题",
+      "下周建议"
+    ]
+  }
+}

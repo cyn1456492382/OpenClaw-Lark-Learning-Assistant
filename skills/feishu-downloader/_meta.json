@@ -1,0 +1,29 @@
+{
+  "name": "feishu-downloader",
+  "version": "1.0.0",
+  "description": "Download file attachments from Feishu chat messages via Feishu Open API.",
+  "env": {
+    "FEISHU_APP_ID": "Feishu app ID",
+    "FEISHU_APP_SECRET": "Feishu app secret"
+  },
+  "scripts": {
+    "download": {
+      "path": "scripts/download.js",
+      "description": "Download a Feishu message file resource",
+      "parameters": {
+        "message_id": {
+          "type": "string",
+          "required": true
+        },
+        "file_key": {
+          "type": "string",
+          "required": true
+        },
+        "output_path": {
+          "type": "string",
+          "required": false
+        }
+      }
+    }
+  }
+}

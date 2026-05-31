@@ -1,0 +1,15 @@
+{
+  "name": "knowledge-bridge",
+  "version": "1.0.0",
+  "description": "强制检索飞书知识库或本地文件后回答，物理封杀幻觉。先搜再答。",
+  "scripts": {
+    "search_and_answer": {
+      "path": "scripts/search_and_answer.py",
+      "description": "检索本地/飞书资料，拼接搜索结果与用户问题",
+      "parameters": {
+        "query": { "type": "string", "required": true, "description": "用户问题或关键词" },
+        "source": { "type": "string", "required": false, "description": "local | feishu-wiki | both (默认 both)" }
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "timezone": "Asia/Shanghai",
+  "schedule": {
+    "cron": "0 8 * * *",
+    "description": "每天 08:00（上海时区）"
+  },
+  "delivery": {
+    "channel": "feishu",
+    "dm": {
+      "enabled": true,
+      "to": "ou_86896f43562e9c77226e9e9540abe4c1"
+    },
+    "groups": ["oc_2d3df5d00bf876bff9570f2ccd4ea5b5"]
+  },
+  "quality": {
+    "excludeUrlDays": 5,
+    "maxItemAgeHours": 72,
+    "requireHttpsUrl": true,
+    "comment": "仅采近72h资讯；近5天已用URL不再推荐；禁止编造链接"
+  },
+  "digest": {
+    "maxItems": 12,
+    "minItems": 6,
+    "language": "zh-CN",
+    "format": "feishu-news",
+    "requireUrlOnOwnLine": true,
+    "topics": [
+      "大模型",
+      "多模态",
+      "AI Agent",
+      "开源模型",
+      "AI 产品",
+      "AI 政策与安全"
+    ]
+  },
+  "sources": {
+    "hackerNews": true,
+    "arxiv": ["cs.AI", "cs.CL", "cs.LG"],
+    "rss": [
+      "https://hnrss.org/newest?q=AI+OR+LLM+OR+GPT&count=15",
+      "https://www.technologyreview.com/feed/"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "paper-analyzer": {
+      "version": "1.0.0",
+      "installedAt": 1779182711311
+    },
+    "feishu-drive-cn": {
+      "version": "1.0.0",
+      "installedAt": 1779182821800
+    },
+    "duckduckgo-search": {
+      "version": "1.0.0",
+      "installedAt": 1779355632197
+    },
+    "terminal": {
+      "version": "1.0.2",
+      "installedAt": 1779527038149
+    }
+  }
+}
